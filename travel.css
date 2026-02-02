@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+header {
+    background-color: #4CAF50;
+    margin-right: 600px;
+    color: white;
+    padding: 20px;
+    text-align: left;
+    
+}
+header:hover {
+    margin-right: 0px;
+    transition: 2s;
+    text-align: center;
+}
+.destinations {
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+.destinations:hover {
+    background-color: #e0e0e0;
+    transition: 2s;
+    transform: scale(1);
+}
+.itineraries {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 100px;
+}
+img:hover {
+    transform: scale(1.1);
+    transition: 2s;
+}
+figcaption:hover {
+    color: blue;
+    transition: 2s;
+    font-size: 20px;
+}
+.videos {
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.video-container {
+    margin: 100px 0 0 0 ;
+}
+iframe{
+    border-radius: 10px;
+    box-shadow: rgb(0, 0, 0) 0px 7px 29px 0px;
+}
+iframe:hover {
+    transform: scale(1.1);
+    transition: 2s;
+    box-shadow: rgb(61, 172, 74);
+}
+.contact {
+    background-color: #4CAF50;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+.reviews {
+    background-color: #f2f2f2;
+}
+.reviews:hover {
+    background-color: #e0e0e0;
+    transition: 2s;
+    transform: scale(1);
+}
+.buy-tickets {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
